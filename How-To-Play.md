@@ -1,1 +1,1 @@
-Written instruction on how to play can be found HERE
+Written instruction on how to play can be found [HERE](https://docs.google.com/document/d/1mmqsjxv79Px4QStFM4X5OEJKfJjl8KTXR46uXP61oL8/edit?usp=sharing)
