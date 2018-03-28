@@ -1,0 +1,1 @@
+Written instruction on how to play can be found HERE
