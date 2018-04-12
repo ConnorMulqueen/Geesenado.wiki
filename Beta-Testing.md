@@ -1,11 +1,18 @@
 ## Use Case #1 (Dodge mechanic):
-As a player when I throw a paper ball at an NPC it will occasionally attempt to dodge the paper ball.
+As a player, while I'm currently in a game and playing, when I throw a paper ball at an NPC that is currently chasing me it will attempt to dodge that paper ball.
 
-**Target:** To test that the NPC will occasionally attempt to dodge projectiles.
+**Target:** To test that the NPC will attempt to dodge a projectile by shifting in the left or right direction when it gets fired at.
 
-**Testing Procedure:** As a player, after starting the game by tapping ‘Start Game’ on the menu and then picking a character, I will throw a paper ball towards a NPC (a yellow square) by tapping the spacebar while the mouse cursor is pointed in the direction of the NPC.
+**Testing Procedure:**
+As a player, when I'm in a game, first I will run towards an NPC using the movement keys - ('w' 'a' 's' 'd').
 
-**Expected Outcome:** The NPC will sometimes attempt to ‘dodge’ the paper ball by shifting left or right depending on the time interval (it is set to only dodge every couple of seconds).
+When I get within a close enough range -- The NPC will begin to start continuously running towards me. 
+
+At this point, I will throw a single paper ball towards the NPC running towards me by tapping the spacebar once while the mouse cursor is pointed in the direction of that NPC, the NPC should attempt to 'dodge' here.
+
+If you are unsure how to navigate the menu to start a game - start the game by left clicking the ‘Start Game’ button on the menu and then picking a character.
+
+**Expected Outcome:** The NPC will sometimes attempt to ‘dodge’ the paper ball by shifting left or right depending on the time interval (it is set to only be able to dodge every 2 seconds).
 
 
 ## Use Case #2 (Quit button returns to menu):
