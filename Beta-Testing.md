@@ -12,7 +12,7 @@ At this point, I will throw a single paper ball towards the NPC running towards 
 
 If you are unsure how to navigate the menu to start a game - start the game by left clicking the ‘Start Game’ button on the menu and then picking a character.
 
-**Expected Outcome:** The NPC will attempt to ‘dodge’ the first paper ball we throw by shifting left or right.
+**Expected Outcome:** The NPC that is running towards us will attempt to ‘dodge’ the first paper ball we throw by shifting left or right.
 
 
 ## Use Case #2 (Quit button returns to menu):
